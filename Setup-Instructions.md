@@ -6,7 +6,7 @@
 
 #### Ubuntu or Any Debian-based Linux Distribution
 
-First download the appropriate `.deb` package for your distribution from the https://www.virtualbox.org/wiki/Linux_Downloads[Virtual Box website].
+First download the appropriate `.deb` package for your distribution from the [Virtual Box website(https://www.virtualbox.org/wiki/Linux_Downloads).
 Next, run the following commands to install Virtual Box on your system.
 
 ```
@@ -16,7 +16,7 @@ sudo dpkg -i <downloaded_file>.deb
 
 #### RHEL/Fedora
 
-First download the appropriate `.rpm` package for your distribution from the https://www.virtualbox.org/wiki/Linux_Downloads[Virtual Box website].
+First download the appropriate `.rpm` package for your distribution from the [Virtual Box website](https://www.virtualbox.org/wiki/Linux_Downloads).
 Next, run the following commands to install Virtual Box on your system.
 
 ```
