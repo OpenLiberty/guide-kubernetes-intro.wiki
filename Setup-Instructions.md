@@ -6,7 +6,7 @@
 
 #### Ubuntu or Any Debian-based Linux Distribution
 
-First download the appropriate `.deb` package for your distribution from the [Virtual Box website(https://www.virtualbox.org/wiki/Linux_Downloads).
+First download the appropriate `.deb` package for your distribution from the [Virtual Box website](https://www.virtualbox.org/wiki/Linux_Downloads).
 Next, run the following commands to install Virtual Box on your system.
 
 ```
@@ -39,7 +39,7 @@ sudo ln -s /opt/kubernetes/kubectl /usr/local/bin/kubectl
 
 ### Install Minikube
 
-Download the latest Minikube release from https://github.com/kubernetes/minikube/releases[Minikube's GitHub page]. Make sure to choose the `minikube-linux-amd64` option.
+Download the latest Minikube release from [Minikube's GitHub page](https://github.com/kubernetes/minikube/releases). Make sure to choose the `minikube-linux-amd64` option.
 
 ```
 chmod +x minikube-linux-amd64
