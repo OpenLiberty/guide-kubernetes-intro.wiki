@@ -2,4 +2,4 @@
 
 ## Pages
 
-* https://github.com/OpenLiberty/draft-guide-kubernetes/wiki/Setup-Instructions
+* [Setup Instructions](https://github.com/OpenLiberty/draft-guide-kubernetes/wiki/Setup-Instructions)
