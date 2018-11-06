@@ -41,9 +41,7 @@ sudo ln -s /opt/kubernetes/kubectl /usr/local/bin/kubectl
 ```
 
 ### Install Minikube
-
-Download the latest Minikube release from [Minikube's GitHub page](https://github.com/kubernetes/minikube/releases). Make sure to choose the `minikube-linux-amd64` option.
-
+Run the following commands to download and install `minikube`.
 ```
 curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.30.0/minikube-linux-amd64 && chmod +x minikube && sudo cp minikube /usr/local/bin/ && rm minikube
 ```
