@@ -15,14 +15,17 @@ sudo dpkg -i <downloaded_file>.deb
 ```
 
 #### RHEL/Fedora
-
-First download the appropriate `.rpm` package for your distribution from the [Virtual Box website](https://www.virtualbox.org/wiki/Linux_Downloads).
-Next, run the following commands to install Virtual Box on your system.
-
+First, run the following commands to install gcc and kernel updates that are required prior to installing VirtualBox:
 ```
-sudo yum install kernel-devel-$(uname -r)
+sudo yum install gcc
+sudo yum install kernel kernel-devel
+systemctl reboot
+```
+Next download the appropriate `.rpm` package for your distribution from the [Virtual Box website](https://www.virtualbox.org/wiki/Linux_Downloads).
+Next, run the following commands to install Virtual Box on your system.
+```
 cd <download_directory>
-sudo rpm -i <downloaded_file>.rpm
+sudo rpm -Uvh <downloaded_file>.rpm
 ```
 
 ### Install kubectl
@@ -42,9 +45,7 @@ sudo ln -s /opt/kubernetes/kubectl /usr/local/bin/kubectl
 Download the latest Minikube release from [Minikube's GitHub page](https://github.com/kubernetes/minikube/releases). Make sure to choose the `minikube-linux-amd64` option.
 
 ```
-chmod +x minikube-linux-amd64
-sudo mv minikube-linux-amd64 /opt/kubernetes/
-sudo ln -s /opt/kubernetes/minikube-linux-amd64 /usr/local/bin/minikube
+curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.30.0/minikube-linux-amd64 && chmod +x minikube && sudo cp minikube /usr/local/bin/ && rm minikube
 ```
 
 ### Start the Kubernetes cluster
