@@ -1,5 +1,5 @@
-### master
-Latest guide and code base live on `openliberty.io`
+### prod
+Latest guide and code base live on the [openliberty.io/guides](https://openliberty.io/guides/).
 
-### qa
-Guide and code base for verification before commit to master
+### staging
+Guide and code base for verification before commit to the `prod` branch.
